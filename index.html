@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8e8ef"><title>For Anju, My Bubu ❤️</title>
+<style>
+:root{--rose:#b85e7b;--deep:#783d5b;--cream:#fffaf8;--ink:#493541}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Noto Serif Sinhala',serif}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:28px 18px;position:relative;overflow:hidden;background:radial-gradient(circle at 15% 20%,#fff 0 8%,transparent 30%),linear-gradient(145deg,#fff7f8,#f6e1eb 55%,#fdf4ee)}
+.glow{position:absolute;border-radius:50%;background:#e8b5c8;opacity:.4;animation:float 8s ease-in-out infinite}.g1{width:180px;height:180px;top:8%;left:-60px}.g2{width:230px;height:230px;bottom:0;right:-80px;animation-delay:-3s}@keyframes float{50%{transform:translateY(-24px) scale(1.06)}}
+.hero-inner{position:relative;max-width:760px}.eyebrow,.tag{letter-spacing:.22em;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--rose)}
+.seal{width:92px;height:92px;border-radius:50%;border:1px solid #d9a9bb;margin:0 auto 22px;display:grid;place-items:center;font-size:38px;background:#fff9}
+h1{font-size:clamp(42px,8vw,82px);line-height:1.02;color:var(--deep);font-weight:normal;margin:20px 0 12px}h1 em{color:var(--rose);font-weight:normal}
+.sub{font-size:clamp(17px,3vw,22px);line-height:1.7;max-width:580px;margin:0 auto 28px}
+.btn{border:0;border-radius:999px;padding:14px 25px;background:var(--deep);color:white;box-shadow:0 8px 22px #783d5b30;cursor:pointer}
+section{padding:76px 20px}.wrap{max-width:1050px;margin:auto}.tag{text-align:center}
+h2{text-align:center;font-size:clamp(30px,5vw,46px);font-weight:normal;color:var(--deep);margin:12px 0 16px}
+.intro{text-align:center;max-width:680px;margin:0 auto 36px;line-height:1.85;font-size:17px}
+.note,.letter{background:white;border:1px solid #f0dce4;border-radius:22px;padding:clamp(24px,5vw,40px);max-width:780px;margin:0 auto;box-shadow:0 12px 35px #783d5b0d;line-height:2;font-size:18px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.photo{padding:0;border:0;background:#f3dce5;border-radius:15px;overflow:hidden;aspect-ratio:4/5;cursor:pointer}.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.photo:hover img{transform:scale(1.045)}
+.reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.reason{background:#fff;border:1px solid #f0dce4;border-radius:18px;padding:22px;text-align:center;line-height:1.7}.reason b{display:block;color:var(--rose);font-size:23px;margin-bottom:8px;font-weight:normal}
+.signature{font-style:italic;color:var(--rose);font-size:25px;margin-top:20px}footer{text-align:center;padding:40px 20px 55px;color:#986b7c;font-size:14px}
+#lightbox{position:fixed;inset:0;background:#21131de8;display:none;align-items:center;justify-content:center;padding:20px;z-index:10}#lightbox img{max-width:95vw;max-height:88vh;object-fit:contain;border-radius:10px}#lightbox button{position:absolute;top:18px;right:22px;border:0;background:#fff;color:#542d41;border-radius:50%;width:42px;height:42px;font-size:24px;cursor:pointer}
+@media(max-width:760px){.gallery{grid-template-columns:repeat(2,1fr)}.reasons{grid-template-columns:1fr 1fr}section{padding:58px 16px}}
+@media(max-width:430px){.reasons{grid-template-columns:1fr}.note,.letter{font-size:16px}}
+
+/* Interactive romantic envelope intro */
+#envelopeIntro{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 50% 35%,#fff 0,#fff7fa 42%,#efd2df 100%);transition:opacity .8s ease,visibility .8s ease}
+#envelopeIntro.dismissed{opacity:0;visibility:hidden;pointer-events:none}
+.envelope-scene{width:min(88vw,430px);text-align:center;perspective:1100px}
+.envelope-kicker{font:11px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#a65d79;margin-bottom:34px}
+.envelope{position:relative;width:100%;height:250px;margin:0 auto 30px;cursor:pointer;filter:drop-shadow(0 22px 25px #783d5b25);outline:none}
+.envelope-back{position:absolute;inset:0;background:linear-gradient(145deg,#e9b8ca,#d995b0);border-radius:8px;box-shadow:inset 0 0 0 1px #ffffff8c}
+.envelope-letter{position:absolute;left:8%;width:84%;height:82%;bottom:5%;padding:28px 12px;background:#fffdfb;border:1px solid #ead4dc;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#783d5b;transition:transform 1s cubic-bezier(.2,.8,.2,1) .35s;z-index:2}
+.envelope-letter span:first-child{font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#b87590}
+.envelope-letter strong{font-size:clamp(24px,6vw,34px);font-weight:normal;margin:12px 0 5px}
+.envelope-letter small{font-size:14px;color:#9b7182}
+.envelope-front{position:absolute;inset:0;z-index:4;background:linear-gradient(155deg,#e8b3c6,#d58ba7);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:0 0 8px 8px}
+.envelope-flap{position:absolute;inset:0;z-index:5;background:linear-gradient(160deg,#f1cbd8,#d995b0);clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top center;transition:transform .85s cubic-bezier(.2,.7,.2,1);backface-visibility:hidden}
+.envelope-seal{position:absolute;z-index:6;left:50%;top:53%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#c68a58,#a96b43);color:#fff8ef;font-size:23px;box-shadow:0 4px 12px #713d4c35;transition:opacity .3s}
+.envelope.opened .envelope-flap{transform:rotateX(180deg)}
+.envelope.opened .envelope-letter{transform:translateY(-125px)}
+.envelope.opened .envelope-seal{opacity:0}
+.envelope-hint{font-size:15px;color:#86546b;line-height:1.8}
+.envelope-hint b{display:block;font-weight:normal;color:#783d5b;font-size:18px;margin-bottom:4px}
+.envelope-sparkle{position:absolute;color:#c28a62;font-size:19px;animation:twinkle 2.2s ease-in-out infinite}
+.envelope-sparkle.s1{left:3%;top:18%}.envelope-sparkle.s2{right:2%;top:28%;animation-delay:.7s}.envelope-sparkle.s3{right:12%;bottom:6%;animation-delay:1.2s}
+@keyframes twinkle{50%{transform:scale(1.45) rotate(18deg);opacity:.45}}
+@media(max-width:430px){.envelope{height:215px}.envelope.opened .envelope-letter{transform:translateY(-108px)}}
+
+</style></head><body>
+<div id="envelopeIntro" aria-label="A birthday letter for Anju">
+  <div class="envelope-scene">
+    <div class="envelope-kicker">A little letter, filled with love</div>
+    <span class="envelope-sparkle s1">✧</span><span class="envelope-sparkle s2">✦</span><span class="envelope-sparkle s3">✧</span>
+    <div class="envelope" id="loveEnvelope" role="button" tabindex="0" aria-label="Open your love letter">
+      <div class="envelope-back"></div>
+      <div class="envelope-letter"><span>To my favourite person</span><strong>My Anju</strong><small>With all my love, Bubu ❤️</small></div>
+      <div class="envelope-front"></div><div class="envelope-flap"></div><div class="envelope-seal">❤</div>
+    </div>
+    <div class="envelope-hint"><b>For my beautiful Bubu</b>Tap the envelope to open your surprise</div>
+  </div>
+</div>
+
+<header class="hero" id="top"><div class="glow g1"></div><div class="glow g2"></div><div class="hero-inner">
+<div class="seal">💌</div><div class="eyebrow">A little surprise, made with love</div>
+<h1>Happy Birthday,<br><em>My Anju</em></h1>
+<p class="sub">To my beautiful Bubu — today is all about you. ❤️<br>ඔයා වෙනුවෙන්, මගේ හදවතින්ම හදපු පුංචි surprise එකක්.</p>
+<button class="btn" onclick="document.getElementById('message').scrollIntoView({behavior:'smooth'})">Open your surprise ✨</button>
+</div></header>
+<section id="message"><div class="wrap"><div class="tag">A message from my heart</div><h2>My Dearest Bubu ❤️</h2>
+<div class="note">මගේ ජීවිතේ ලස්සනම දේවල් අතරින් ඔයාට තියෙන්නේ විශේෂම තැනක්.
+You are my favourite person, my happiness, and my forever love.
+<br>ඔයාගේ හිනාව මට හැමදාම සතුටක්. දුකේදීත් සතුටේදීත් මගේ ළඟින් ඉන්නවට thank you, my love.
+<br>හැමදාමත් ඔයාගේ හීනවලට support කරමින්, ඔයාට ආදරෙන් බලාගන්න මම උත්සාහ කරනවා.
+<br><strong>Happy Birthday, Anju. I love you, Bubu — today and always. ❤️</strong></div></div></section>
+<section style="background:#fbf0f4" id="memories"><div class="wrap"><div class="tag">Little moments, endless love</div><h2>Our Memories 📸</h2>
+<p class="intro">Every picture holds a moment. Every moment means something to me. Tap any photo to see it bigger. ❤️</p>
+<div class="gallery" id="gallery"><button class="photo" data-src="photos/memory-01.jpeg" aria-label="Open memory 1"><img loading="lazy" src="photos/memory-01.jpeg" alt="Shared memory 1"></button>
+<button class="photo" data-src="photos/memory-02.jpeg" aria-label="Open memory 2"><img loading="lazy" src="photos/memory-02.jpeg" alt="Shared memory 2"></button>
+<button class="photo" data-src="photos/memory-03.jpeg" aria-label="Open memory 3"><img loading="lazy" src="photos/memory-03.jpeg" alt="Shared memory 3"></button>
+<button class="photo" data-src="photos/memory-04.jpeg" aria-label="Open memory 4"><img loading="lazy" src="photos/memory-04.jpeg" alt="Shared memory 4"></button>
+<button class="photo" data-src="photos/memory-05.jpeg" aria-label="Open memory 5"><img loading="lazy" src="photos/memory-05.jpeg" alt="Shared memory 5"></button>
+<button class="photo" data-src="photos/memory-06.jpeg" aria-label="Open memory 6"><img loading="lazy" src="photos/memory-06.jpeg" alt="Shared memory 6"></button>
+<button class="photo" data-src="photos/memory-07.jpeg" aria-label="Open memory 7"><img loading="lazy" src="photos/memory-07.jpeg" alt="Shared memory 7"></button>
+<button class="photo" data-src="photos/memory-08.jpeg" aria-label="Open memory 8"><img loading="lazy" src="photos/memory-08.jpeg" alt="Shared memory 8"></button>
+<button class="photo" data-src="photos/memory-09.jpeg" aria-label="Open memory 9"><img loading="lazy" src="photos/memory-09.jpeg" alt="Shared memory 9"></button>
+<button class="photo" data-src="photos/memory-10.jpeg" aria-label="Open memory 10"><img loading="lazy" src="photos/memory-10.jpeg" alt="Shared memory 10"></button>
+<button class="photo" data-src="photos/memory-11.jpeg" aria-label="Open memory 11"><img loading="lazy" src="photos/memory-11.jpeg" alt="Shared memory 11"></button>
+<button class="photo" data-src="photos/memory-12.jpeg" aria-label="Open memory 12"><img loading="lazy" src="photos/memory-12.jpeg" alt="Shared memory 12"></button>
+<button class="photo" data-src="photos/memory-13.jpeg" aria-label="Open memory 13"><img loading="lazy" src="photos/memory-13.jpeg" alt="Shared memory 13"></button>
+<button class="photo" data-src="photos/memory-14.jpeg" aria-label="Open memory 14"><img loading="lazy" src="photos/memory-14.jpeg" alt="Shared memory 14"></button>
+<button class="photo" data-src="photos/memory-15.jpeg" aria-label="Open memory 15"><img loading="lazy" src="photos/memory-15.jpeg" alt="Shared memory 15"></button>
+<button class="photo" data-src="photos/memory-16.jpeg" aria-label="Open memory 16"><img loading="lazy" src="photos/memory-16.jpeg" alt="Shared memory 16"></button>
+<button class="photo" data-src="photos/memory-17.jpeg" aria-label="Open memory 17"><img loading="lazy" src="photos/memory-17.jpeg" alt="Shared memory 17"></button>
+<button class="photo" data-src="photos/memory-18.jpeg" aria-label="Open memory 18"><img loading="lazy" src="photos/memory-18.jpeg" alt="Shared memory 18"></button>
+<button class="photo" data-src="photos/memory-19.jpeg" aria-label="Open memory 19"><img loading="lazy" src="photos/memory-19.jpeg" alt="Shared memory 19"></button>
+<button class="photo" data-src="photos/memory-20.jpeg" aria-label="Open memory 20"><img loading="lazy" src="photos/memory-20.jpeg" alt="Shared memory 20"></button>
+<button class="photo" data-src="photos/memory-21.jpeg" aria-label="Open memory 21"><img loading="lazy" src="photos/memory-21.jpeg" alt="Shared memory 21"></button>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div></div></section>
+<section id="reasons"><div class="wrap"><div class="tag">A dozen little reasons</div><h2>12 Reasons I Love You</h2><p class="intro">And honestly, Bubu… there are a million more. 🥰</p>
+<div class="reasons">
+<div class="reason"><b>01</b>Your beautiful smile 😊</div><div class="reason"><b>02</b>The way you make ordinary days special</div><div class="reason"><b>03</b>Your caring heart ❤️</div>
+<div class="reason"><b>04</b>Your laughter that brightens my day</div><div class="reason"><b>05</b>Because I can be myself with you</div><div class="reason"><b>06</b>The little things you do</div>
+<div class="reason"><b>07</b>Because you are my best friend</div><div class="reason"><b>08</b>Your strength and kindness</div><div class="reason"><b>09</b>All the memories we are making</div>
+<div class="reason"><b>10</b>The comfort of having you beside me</div><div class="reason"><b>11</b>Because every day I choose you</div><div class="reason"><b>12</b>Simply because you are you, my Anju</div>
+</div></div></section>
+<section style="background:#fbf0f4" id="letter"><div class="wrap"><div class="tag">One last thing</div><h2>For You, My Bubu 💗</h2>
+<div class="letter">My beautiful Anju,<br>ජීවිතේ හැම දවසක්ම perfect නොවුණත්, ඔයා මගේ ළඟ ඉන්න එක ඒ හැම දවසක්ම special කරනවා.
+<br>I don't need a perfect life. I just want a lifetime of little moments with you — laughing together, supporting each other, and making memories.
+<br>ඔයාගේ හැම උපන්දිනයක්ම මීටත් වඩා ලස්සන කරන්න මට පුළුවන් වෙන්න කියලා මම ප්‍රාර්ථනා කරනවා.
+<br>Thank you for being my person. Keep smiling, keep shining, and never forget how much you are loved.
+<div class="signature">Forever yours, ❤️</div></div></div></section>
+<footer>Made with endless love, just for Anju · <a href="#top" style="color:inherit">Back to top ↑</a></footer>
+<div id="lightbox"><button id="close" aria-label="Close">×</button><img id="largePhoto" alt="Our memory"></div>
+<script>
+
+const intro=document.getElementById('envelopeIntro'),envelope=document.getElementById('loveEnvelope');
+function openLoveLetter(){if(envelope.classList.contains('opened'))return;envelope.classList.add('opened');setTimeout(()=>{intro.classList.add('dismissed');document.body.style.overflow='';},1700)}
+envelope.addEventListener('click',openLoveLetter);
+envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLoveLetter()}});
+document.body.style.overflow='hidden';
+
+const box=document.getElementById('lightbox'),large=document.getElementById('largePhoto');
+document.querySelectorAll('.photo').forEach(b=>b.addEventListener('click',()=>{large.src=b.dataset.src;box.style.display='flex'}));
+function closePhoto(){box.style.display='none';large.src=''}
+document.getElementById('close').addEventListener('click',closePhoto);
+box.addEventListener('click',e=>{if(e.target===box)closePhoto()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePhoto()});
+</script></body></html>
