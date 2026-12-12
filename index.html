@@ -19,7 +19,7 @@ h2{text-align:center;font-size:clamp(30px,5vw,46px);font-weight:normal;color:var
 .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.photo{padding:0;border:0;background:#f3dce5;border-radius:15px;overflow:hidden;aspect-ratio:4/5;cursor:pointer}.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.photo:hover img{transform:scale(1.045)}
 .reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.reason{background:#fff;border:1px solid #f0dce4;border-radius:18px;padding:22px;text-align:center;line-height:1.7}.reason b{display:block;color:var(--rose);font-size:23px;margin-bottom:8px;font-weight:normal}
 .signature{font-style:italic;color:var(--rose);font-size:25px;margin-top:20px}footer{text-align:center;padding:40px 20px 55px;color:#986b7c;font-size:14px}
-#lightbox{position:fixed;inset:0;background:#21131de8;display:none;align-items:center;justify-content:center;padding:20px;z-index:10}#lightbox img{max-width:95vw;max-height:88vh;object-fit:contain;border-radius:10px}#lightbox button{position:absolute;top:18px;right:22px;border:0;background:#fff;color:#542d41;border-radius:50%;width:42px;height:42px;font-size:24px;cursor:pointer}
+
 @media(max-width:760px){.gallery{grid-template-columns:repeat(2,1fr)}.reasons{grid-template-columns:1fr 1fr}section{padding:58px 16px}}
 @media(max-width:430px){.reasons{grid-template-columns:1fr}.note,.letter{font-size:16px}}
 
@@ -104,11 +104,11 @@ footer{background:#fff9f7}
 .love-note-box button:hover,.gallery-controls button:hover{transform:translateY(-2px)}
 .gallery-controls{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin:22px auto 0;color:#875d6e;font:13px Arial,sans-serif}
 .gallery-controls button{padding:9px 16px}
-#lightbox{flex-direction:column;gap:14px}
-#lightbox img{transition:opacity .2s,transform .2s}
-.lightbox-tools{display:flex;align-items:center;gap:14px;color:#fff;font:13px Arial,sans-serif}
-.lightbox-tools button{position:static;width:auto;height:auto;border:1px solid #ffffff55;border-radius:999px;padding:9px 16px;background:#ffffff18;color:#fff;font-size:14px;backdrop-filter:blur(8px)}
-#lightbox #close{position:absolute;top:18px;right:22px;width:42px;height:42px;padding:0;border:0;background:#fff;color:#542d41;font-size:24px}
+
+
+
+
+
 #kissButton{position:fixed;left:18px;bottom:18px;z-index:20;border:1px solid #d5b58d;border-radius:999px;padding:12px 16px;background:#fffaf4ed;color:#754858;box-shadow:0 8px 25px #57364422;backdrop-filter:blur(12px);font:13px Arial,sans-serif;cursor:pointer;transition:transform .25s}
 #kissButton:hover{transform:translateY(-3px)}
 .heart-pop{position:fixed;z-index:55;pointer-events:none;font-size:22px;animation:heartRise 1.5s ease-out forwards}
@@ -139,22 +139,22 @@ h1,h2,.signature,.envelope-letter strong{font-family:'Cormorant Garamond',Georgi
 .gift .gift-icon{display:block;font-size:42px;margin-bottom:10px}.gift strong{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600}
 .gift-result{max-width:680px;margin:18px auto 0;min-height:58px;padding:16px;border-radius:16px;background:#fff8f6;color:#754858;line-height:1.8;border:1px dashed #d6b58e;opacity:0;transition:.35s}
 .gift-result.show{opacity:1}
-.memory-pick{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:22px auto 0}
-.memory-pick button{border:1px solid #d5b58d;border-radius:999px;padding:12px 20px;background:linear-gradient(110deg,#855061,#b77b83 55%,#a77c59);color:#fff;cursor:pointer;box-shadow:0 8px 20px #8b596322}
-.memory-pick button:hover{transform:translateY(-2px)}
+
+
+
 @media(max-width:560px){.gift-grid{grid-template-columns:1fr;max-width:340px}.gift{min-height:115px;padding:16px}.candle-row{gap:16px}}
 @media(prefers-reduced-motion:reduce){.cake{animation:none}}
 
 
 /* Added interactive love-story experiences */
-.photo{position:relative}.memory-caption{position:absolute;left:0;right:0;bottom:0;margin:0;text-align:center;padding:26px 5px 10px;color:#fff;font-size:13px;line-height:1.5;background:linear-gradient(transparent,#35202acc);pointer-events:none}.memory-caption b,.memory-caption span{display:block}.memory-caption b{font-family:'Cormorant Garamond',serif;font-size:21px;color:#fff;font-weight:600}
-.extra-section{background:linear-gradient(145deg,#fffaf8,#f8e9ed)}.timeline{max-width:760px;margin:35px auto;position:relative}.timeline:before{content:"";position:absolute;left:25px;top:8px;bottom:8px;width:1px;background:#c9a477}.timeline-item{display:flex;gap:22px;position:relative;margin:0 0 24px;align-items:flex-start}.timeline-item>i{font-style:normal;flex:0 0 52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1px solid #d7b78f;z-index:1;color:#a66e72}.timeline-item>div{background:#fff;border:1px solid #ead8d0;border-radius:4px 18px 4px 18px;padding:18px 22px;flex:1;box-shadow:0 8px 24px #79515d0c}.timeline-item small{letter-spacing:.2em;color:#b18a71;font:10px Arial}.timeline-item h3{margin:6px 0;color:#713f50;font:600 25px 'Cormorant Garamond',serif}.timeline-item p{margin:0;line-height:1.8}.soft-note{color:#986b7c}
-.scratch-card{display:block;position:relative;overflow:hidden;margin:25px auto;width:min(100%,560px);min-height:190px;border:1px solid #d6b58e;border-radius:20px;background:linear-gradient(140deg,#fff,#fae9ed);color:#713f50;cursor:pointer;box-shadow:0 16px 35px #79515d16}.scratch-cover{position:absolute;inset:0;z-index:2;display:grid;place-content:center;gap:6px;background:repeating-linear-gradient(135deg,#dcb9c4 0 10px,#e9d0d7 10px 20px);font-size:55px;color:#fff;text-shadow:0 3px 12px #86546b66;transition:transform .8s,opacity .8s}.scratch-cover small{font:11px Arial;letter-spacing:.25em}.scratch-message{display:grid;place-items:center;min-height:190px;padding:28px;font:22px/1.7 'Cormorant Garamond',serif}.scratch-card.revealed .scratch-cover{transform:translateY(-105%);opacity:0;pointer-events:none}
+.photo{position:relative}
+.extra-section{background:linear-gradient(145deg,#fffaf8,#f8e9ed)}.timeline-item p{margin:0;line-height:1.8}.soft-note{color:#986b7c}
+.scratch-cover small{font:11px Arial;letter-spacing:.25em}.scratch-card.revealed 
 .constellation{position:relative;width:min(100%,420px);height:220px;margin:10px auto;background:radial-gradient(ellipse,#3d3456,#1c1a31);border-radius:22px;overflow:hidden}.constellation svg{position:absolute;inset:10px;width:calc(100% - 20px);height:calc(100% - 20px);pointer-events:none}.constellation path{fill:none;stroke:#e8d5a8;stroke-opacity:.5;stroke-width:1.2}.constellation button{position:absolute;z-index:2;border:0;background:transparent;color:#ffe9ad;font-size:35px;cursor:pointer;filter:drop-shadow(0 0 9px #fff2b5)}.constellation button:nth-child(1){left:8%;top:55%}.constellation button:nth-child(2){left:30%;top:7%}.constellation button:nth-child(3){right:31%;top:36%}.constellation button:nth-child(4){right:8%;top:2%}.interactive-result{max-width:620px;min-height:52px;margin:18px auto;padding:15px 18px;border:1px dashed #d6b58e;border-radius:16px;background:#fff9f7;color:#784d60;text-align:center;line-height:1.7}
-promise-list{max-width:720px;margin:auto;display:grid;gap:12px}.promise-list label{display:flex;gap:12px;align-items:center;padding:16px 18px;background:#fff;border:1px solid #ead8d0;border-radius:14px;line-height:1.6}.promise-list input{accent-color:#ad7180;width:18px;height:18px}.promise-list input:checked+span{text-decoration:line-through}
-.rose-garden{display:flex;justify-content:center;align-items:end;gap:14px;min-height:130px;max-width:600px;margin:15px auto;padding:20px;background:linear-gradient(#f9eef1 0 72%,#d8c1a5 72%);border-radius:20px;overflow:hidden}.rose-garden span{font-size:48px;transform-origin:bottom;animation:roseBloom .7s ease both}.rose-garden span:nth-child(even){animation-delay:.15s}@keyframes roseBloom{from{transform:scale(.1) rotate(-20deg);opacity:0}to{transform:scale(1);opacity:1}}
+promise-list{max-width:720px;margin:auto;display:grid;gap:12px}...
+to{transform:scale(1);opacity:1}}
 .finale-section{text-align:center}.finale-section .wrap{padding:25px 0}#finaleOverlay{position:fixed;inset:0;z-index:60;display:none;place-items:center;text-align:center;padding:25px;background:radial-gradient(circle,#59344e,#171323 78%);color:#fff8f5;overflow:hidden}#finaleOverlay.show{display:grid;animation:finaleFade .6s ease both}@keyframes finaleFade{from{opacity:0}to{opacity:1}}#closeFinale{position:absolute;right:22px;top:18px;border:1px solid #d9b987;background:#fff2;color:white;border-radius:50%;width:44px;height:44px;font-size:26px;cursor:pointer}.finale-content{position:relative;z-index:2;max-width:700px}.finale-content>p:first-of-type{letter-spacing:.35em;color:#e5c69b;font:12px Arial}.finale-content h2{color:#fff;font-size:clamp(55px,12vw,100px);margin:8px}.finale-content h3{font-weight:400;line-height:1.8}.finale-hearts{font-size:clamp(26px,6vw,48px);margin:24px 0;animation:heartGlow 1.6s ease-in-out infinite alternate}@keyframes heartGlow{to{transform:scale(1.08);filter:drop-shadow(0 0 20px #f4b9d2)}}.forever-line{color:#e9cda8}
-@media(max-width:600px){.timeline-item{gap:12px}.timeline-item>i{flex-basis:42px;height:42px}.timeline:before{left:20px}.timeline-item>div{padding:15px}rose-garden{gap:6px}.rose-garden span{font-size:37px}}
+@media(max-width:600px){rose-garden{gap:6px}}
 
 
 /* Alignment and responsive polish */
@@ -162,25 +162,25 @@ html,body{width:100%;max-width:100%;overflow-x:hidden}
 img,svg{max-width:100%}
 .wrap{width:min(100%,1050px);padding-left:clamp(0px,1vw,10px);padding-right:clamp(0px,1vw,10px)}
 .gallery{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
-.photo{width:100%;min-width:0;display:block;position:relative}
+.photo{width:100%;min-width:0;display:block;position:relative;cursor:default;pointer-events:none}
 .photo img{width:100%;height:100%;object-fit:cover}
 .reasons{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
 .reason{min-width:0;overflow-wrap:anywhere}
 .gift-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-.timeline-item>div{min-width:0}
-.promise-list label{align-items:flex-start}
-.promise-list input{flex:0 0 18px;margin-top:4px}
+
+.
+.
 #kissButton,#musicToggle{max-width:calc(50vw - 18px);white-space:nowrap}
 @media(max-width:760px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.reasons{grid-template-columns:repeat(2,minmax(0,1fr))}.gift-grid{grid-template-columns:1fr;max-width:420px}}
-@media(max-width:430px){.reasons{grid-template-columns:1fr}.timeline-item{gap:10px}.timeline-item>i{flex-basis:42px;height:42px}.timeline:before{left:20px}.timeline-item>div{padding:14px}.memory-caption{font-size:11px}.memory-caption b{font-size:18px}#kissButton,#musicToggle{font-size:11px;padding:9px 10px}}
+@media(max-width:430px){.reasons{grid-template-columns:1fr}#kissButton,#musicToggle{font-size:11px;padding:9px 10px}}
 </style></head><body>
 <div id="scrollProgress" aria-hidden="true"></div><audio id="bgMusic" src="music.mp3" preload="auto" loop></audio>
-<button id="musicToggle" type="button" aria-label="Play background music"><span class="music-dot"></span><span id="musicLabel">අපේ song එක play කරන්න ♫</span></button><button id="kissButton" type="button">kiss එකක් එවන්න 💋</button><div id="toast" role="status" aria-live="polite">A kiss for my Bubu! 💗</div>
-<div id="envelopeIntro" aria-label="A birthday letter for Anju">
+<button id="musicToggle" type="button"><span class="music-dot"></span><span id="musicLabel">අපේ song එක play කරන්න ♫</span></button><button id="kissButton" type="button">kiss එකක් එවන්න 💋</button><div id="toast" role="status" aria-live="polite">A kiss for my Bubu! 💗</div>
+<div id="envelopeIntro">
   <div class="envelope-scene">
     <div class="envelope-kicker">A little letter, filled with love</div>
     <span class="envelope-sparkle s1">✧</span><span class="envelope-sparkle s2">✦</span><span class="envelope-sparkle s3">✧</span>
-    <div class="envelope" id="loveEnvelope" role="button" tabindex="0" aria-label="ඔයාගේ love letter එක open කරන්න">
+    <div class="envelope" id="loveEnvelope" role="button" tabindex="0">
       <div class="envelope-back"></div>
       <div class="envelope-letter"><span>To my favourite person</span><strong>මගේ Anju</strong><small>With all my love, Bubu ❤️</small></div>
       <div class="envelope-front"></div><div class="envelope-flap"></div><div class="envelope-seal">❤</div>
@@ -202,28 +202,28 @@ You are my favourite person, my happiness, and my forever love.
 <br>හැමදාමත් ඔයාගේ හීනවලට support කරමින්, ඔයාට ආදරෙන් බලාගන්න මම උත්සාහ කරනවා.
 <br><strong>සුභ උපන්දිනයක්, Anju. I love you, Bubu — today and always. ❤️</strong></div></div></section>
 <section style="background:#fbf0f4" id="memories" class="reveal"><div class="wrap"><div class="tag">පුංචි මතකයන්, ඉවරයක් නැති ආදරයක්</div><h2>අපේ මතකයන් 📸</h2>
-<p class="intro">මේ හැම photo එකකම අපේ ලස්සන මතකයක් තියෙනවා. Photo එකක් tap කරලා ලොකුවට බලන්න. ❤️</p>
-<div class="gallery" id="gallery"><button class="photo" data-src="photos/memory-01.jpeg" aria-label="මතකය 1 බලන්න"><img loading="lazy" src="photos/memory-01.jpeg" alt="Shared memory 1"><div class="memory-caption"><b>Our First Photo</b><span>මතකද මුලින්ම ගත්ත photo එක?</span></div></button>
-<button class="photo" data-src="photos/memory-02.jpeg" aria-label="මතකය 2 බලන්න"><img loading="lazy" src="photos/memory-02.jpeg" alt="Shared memory 2"><div class="memory-caption"><b>අපේ මුල්ම kiss එක</b><span>මේ ඔයා මට දුන්න මුල්ම kiss එක. 💋</span></div></button>
-<button class="photo" data-src="photos/memory-03.jpeg" aria-label="මතකය 3 බලන්න"><img loading="lazy" src="photos/memory-03.jpeg" alt="Shared memory 3"><div class="memory-caption"><b>Shopping Day</b><span>මේ අපි shopping කරන්න ගිය දවස.</span></div></button>
-<button class="photo" data-src="photos/memory-04.jpeg" aria-label="මතකය 4 බලන්න"><img loading="lazy" src="photos/memory-04.jpeg" alt="Shared memory 4"><div class="memory-caption"><b>Port City</b><span>අපි දෙන්නා Port City ගිය දවස. ❤️</span></div></button>
-<button class="photo" data-src="photos/memory-05.jpeg" aria-label="Open කරන්න memory 5"><img loading="lazy" src="photos/memory-05.jpeg" alt="Shared memory 5"></button>
-<button class="photo" data-src="photos/memory-06.jpeg" aria-label="Open කරන්න memory 6"><img loading="lazy" src="photos/memory-06.jpeg" alt="Shared memory 6"></button>
-<button class="photo" data-src="photos/memory-07.jpeg" aria-label="Open කරන්න memory 7"><img loading="lazy" src="photos/memory-07.jpeg" alt="Shared memory 7"></button>
-<button class="photo" data-src="photos/memory-08.jpeg" aria-label="Open කරන්න memory 8"><img loading="lazy" src="photos/memory-08.jpeg" alt="Shared memory 8"></button>
-<button class="photo" data-src="photos/memory-09.jpeg" aria-label="Open කරන්න memory 9"><img loading="lazy" src="photos/memory-09.jpeg" alt="Shared memory 9"></button>
-<button class="photo" data-src="photos/memory-10.jpeg" aria-label="මතකය 1 බලන්න0"><img loading="lazy" src="photos/memory-10.jpeg" alt="Shared memory 10"></button>
-<button class="photo" data-src="photos/memory-11.jpeg" aria-label="මතකය 1 බලන්න1"><img loading="lazy" src="photos/memory-11.jpeg" alt="Shared memory 11"></button>
-<button class="photo" data-src="photos/memory-12.jpeg" aria-label="මතකය 1 බලන්න2"><img loading="lazy" src="photos/memory-12.jpeg" alt="Shared memory 12"></button>
-<button class="photo" data-src="photos/memory-13.jpeg" aria-label="මතකය 1 බලන්න3"><img loading="lazy" src="photos/memory-13.jpeg" alt="Shared memory 13"></button>
-<button class="photo" data-src="photos/memory-14.jpeg" aria-label="මතකය 1 බලන්න4"><img loading="lazy" src="photos/memory-14.jpeg" alt="Shared memory 14"></button>
-<button class="photo" data-src="photos/memory-15.jpeg" aria-label="මතකය 1 බලන්න5"><img loading="lazy" src="photos/memory-15.jpeg" alt="Shared memory 15"></button>
-<button class="photo" data-src="photos/memory-16.jpeg" aria-label="මතකය 1 බලන්න6"><img loading="lazy" src="photos/memory-16.jpeg" alt="Shared memory 16"></button>
-<button class="photo" data-src="photos/memory-17.jpeg" aria-label="මතකය 1 බලන්න7"><img loading="lazy" src="photos/memory-17.jpeg" alt="Shared memory 17"></button>
-<button class="photo" data-src="photos/memory-18.jpeg" aria-label="මතකය 1 බලන්න8"><img loading="lazy" src="photos/memory-18.jpeg" alt="Shared memory 18"></button>
-<button class="photo" data-src="photos/memory-19.jpeg" aria-label="මතකය 1 බලන්න9"><img loading="lazy" src="photos/memory-19.jpeg" alt="Shared memory 19"></button>
-<button class="photo" data-src="photos/memory-20.jpeg" aria-label="මතකය 2 බලන්න0"><img loading="lazy" src="photos/memory-20.jpeg" alt="Shared memory 20"></button>
-<button class="photo" data-src="photos/memory-21.jpeg" aria-label="මතකය 2 බලන්න1"><img loading="lazy" src="photos/memory-21.jpeg" alt="Shared memory 21"></button>
+<p class="intro">මේ හැම photo එකකම අපේ ලස්සන මතකයක් තියෙනවා. අපේ ලස්සන මතකයන් එකම තැනක. ❤️</p>
+<div class="gallery" id="gallery"><div class="photo" data-src="photos/memory-01.jpeg"><img loading="lazy" src="photos/memory-01.jpeg" alt="Shared memory 1"></div>
+<div class="photo" data-src="photos/memory-02.jpeg"><img loading="lazy" src="photos/memory-02.jpeg" alt="Shared memory 2"></div>
+<div class="photo" data-src="photos/memory-03.jpeg"><img loading="lazy" src="photos/memory-03.jpeg" alt="Shared memory 3"></div>
+<div class="photo" data-src="photos/memory-04.jpeg"><img loading="lazy" src="photos/memory-04.jpeg" alt="Shared memory 4"></div>
+<div class="photo" data-src="photos/memory-05.jpeg"><img loading="lazy" src="photos/memory-05.jpeg" alt="Shared memory 5"></div>
+<div class="photo" data-src="photos/memory-06.jpeg"><img loading="lazy" src="photos/memory-06.jpeg" alt="Shared memory 6"></div>
+<div class="photo" data-src="photos/memory-07.jpeg"><img loading="lazy" src="photos/memory-07.jpeg" alt="Shared memory 7"></div>
+<div class="photo" data-src="photos/memory-08.jpeg"><img loading="lazy" src="photos/memory-08.jpeg" alt="Shared memory 8"></div>
+<div class="photo" data-src="photos/memory-09.jpeg"><img loading="lazy" src="photos/memory-09.jpeg" alt="Shared memory 9"></div>
+<div class="photo" data-src="photos/memory-10.jpeg"><img loading="lazy" src="photos/memory-10.jpeg" alt="Shared memory 10"></div>
+<div class="photo" data-src="photos/memory-11.jpeg"><img loading="lazy" src="photos/memory-11.jpeg" alt="Shared memory 11"></div>
+<div class="photo" data-src="photos/memory-12.jpeg"><img loading="lazy" src="photos/memory-12.jpeg" alt="Shared memory 12"></div>
+<div class="photo" data-src="photos/memory-13.jpeg"><img loading="lazy" src="photos/memory-13.jpeg" alt="Shared memory 13"></div>
+<div class="photo" data-src="photos/memory-14.jpeg"><img loading="lazy" src="photos/memory-14.jpeg" alt="Shared memory 14"></div>
+<div class="photo" data-src="photos/memory-15.jpeg"><img loading="lazy" src="photos/memory-15.jpeg" alt="Shared memory 15"></div>
+<div class="photo" data-src="photos/memory-16.jpeg"><img loading="lazy" src="photos/memory-16.jpeg" alt="Shared memory 16"></div>
+<div class="photo" data-src="photos/memory-17.jpeg"><img loading="lazy" src="photos/memory-17.jpeg" alt="Shared memory 17"></div>
+<div class="photo" data-src="photos/memory-18.jpeg"><img loading="lazy" src="photos/memory-18.jpeg" alt="Shared memory 18"></div>
+<div class="photo" data-src="photos/memory-19.jpeg"><img loading="lazy" src="photos/memory-19.jpeg" alt="Shared memory 19"></div>
+<div class="photo" data-src="photos/memory-20.jpeg"><img loading="lazy" src="photos/memory-20.jpeg" alt="Shared memory 20"></div>
+<div class="photo" data-src="photos/memory-21.jpeg"><img loading="lazy" src="photos/memory-21.jpeg" alt="Shared memory 21"></div>
 
 
 
@@ -254,7 +254,7 @@ You are my favourite person, my happiness, and my forever love.
 
 
 
-</div><div class="gallery-controls"><button type="button" id="startSlideshow">▶ අපේ memories බලමු</button><span>21 little moments, one big love</span></div></div></section>
+</div></div></section>
 <section id="reasons" class="reveal"><div class="wrap"><div class="tag">ඔයාට ආදරේ කරන්න හේතු 21ක්</div><h2>ඔයාට ආදරේ කරන්න හේතු 21ක්</h2><p class="intro">ඇත්තටම Bubu… මේ 21ට වඩා තව million reasons තියෙනවා. 🥰</p>
 <div class="reasons">
 <div class="reason"><b>01</b>ඔයාගේ ලස්සන හිනාව 😊</div><div class="reason"><b>02</b>සාමාන්‍ය දවස් පවා special කරන විදිහ</div><div class="reason"><b>03</b>ඔයාගේ ආදරණීය හදවත ❤️</div>
@@ -268,8 +268,8 @@ You are my favourite person, my happiness, and my forever love.
   <div class="tag">පුංචි birthday magic එකක්</div><h2>Wish එකක් කරන්න, මගේ Bubu ✨</h2>
   <p class="intro">ඇස් දෙක පියාගෙන ලස්සන wish එකක් කරන්න. ඊට පස්සේ candles එකින් එක tap කරලා නිවන්න. ඔයාගේ හැම wish එකක්ම සැබෑ වෙන්න කියලා මම ප්‍රාර්ථනා කරනවා. ❤️</p>
   <div class="v3-panel">
-    <div class="cake-stage" aria-label="Birthday cake with three candles">
-      <div class="candle-row"><button class="candle" type="button" aria-label="Blow out candle one">🕯️</button><button class="candle" type="button" aria-label="Blow out candle two">🕯️</button><button class="candle" type="button" aria-label="Blow out candle three">🕯️</button></div>
+    <div class="cake-stage">
+      <div class="candle-row"><button class="candle" type="button">🕯️</button><button class="candle" type="button">🕯️</button><button class="candle" type="button">🕯️</button></div>
       <div class="cake">🎂</div>
     </div>
     <div class="v3-hint" id="candleHint">Tap the three candles one by one to make your wish. 🌷</div>
@@ -285,27 +285,17 @@ You are my favourite person, my happiness, and my forever love.
     </div>
     <div class="gift-result" id="giftResult" aria-live="polite">Your surprise will appear here. 💗</div>
   </div>
-  <div class="v3-panel">
-    <div class="tag">අහම්බෙන් තෝරගත්ත අපේ මතකයක්</div><h2 style="font-size:clamp(27px,4vw,36px)">අහම්බෙන් තෝරගන්න මතකයක් 📸</h2>
-    <p class="v3-hint">අපේ මතකයන් 21න් එකක් website එකෙන් තෝරලා ආයෙත් ඒ මොහොත මතක් කරගමු.</p>
-    <div class="memory-pick"><button type="button" id="randomMemory">අපේ මතකයක් තෝරන්න ✨</button></div>
-  </div>
 </div></section>
 
 
-<section id="loveStory" class="reveal extra-section"><div class="wrap"><div class="tag">අපේ ආදර කතාවේ පරිච්ඡේද</div><h2>අපේ ආදර කතාව ✨</h2><p class="intro">පුංචි ආරම්භයක ඉඳන්, අපිට ඉස්සරහටත් එකතු කරගන්න තියෙන ලස්සන මතකයන් දක්වා… ❤️</p><div class="timeline">
-<div class="timeline-item"><i>♡</i><div><small>පරිච්ඡේදය 01</small><h3>අපේ මුල්ම photo එක</h3><p>එදා ගත්ත ඒ පළවෙනි photo එක… අදටත් මගේ favourite memories අතරේ. ❤️</p></div></div>
-<div class="timeline-item"><i>💋</i><div><small>පරිච්ඡේදය 02</small><h3>අපේ මුල්ම kiss එක</h3><p>ඔයා මට දුන්න ඒ පළවෙනි kiss එක… කවදාවත් අමතක නොවන මොහොතක්.</p></div></div>
-<div class="timeline-item"><i>🛍️</i><div><small>පරිච්ඡේදය 03</small><h3>අපි shopping ගිය දවස</h3><p>පුංචි shopping trip එකක් වුණත්, ඔයා එක්ක ගත කරන හැම මොහොතක්ම special.</p></div></div>
-<div class="timeline-item"><i>🌆</i><div><small>පරිච්ඡේදය 04</small><h3>Port City ගිය දවස</h3><p>අපි දෙන්නා Port City ගිය දවස… තවත් ලස්සන මතකයක් අපේ කතාවට එකතු වුණා.</p></div></div>
-</div><p class="intro soft-note">තව ලස්සන chapters ගොඩක් අපිට එකතු කරගන්න තියෙනවා, මගේ Bubu. 💗</p></div></section>
-<section id="scratch" class="reveal extra-section"><div class="wrap"><div class="tag">ඔයාට විතරක් තියෙන රහසක්</div><h2>Scratch කරලා secret එක බලන්න 💌</h2><p class="intro">පහළ තියෙන heart එක scratch කරන්න, නැත්නම් tap කරන්න. ඔයාටම ලියපු secret message එකක් තියෙනවා. 💗</p><button id="scratchCard" class="scratch-card" type="button" aria-label="Reveal secret message"><span class="scratch-cover">♡<small>මෙතැනින් scratch කරන්න</small></span><span class="scratch-message">Anju, තව කොච්චර birthdays ආවත් ඒ හැම දවසකම ඔයා ළඟින්ම ඉන්නයි මට ඕනේ. I love you, Bubu! ❤️</span></button></div></section>
-<section id="constellation" class="reveal extra-section"><div class="wrap"><div class="tag">අහසේ තරු අතර ලියවුණු අපේ ආදරය</div><h2>අපේ ආදර තරු රටාව 🌌</h2><p class="intro">හැම star එකක්ම tap කරලා අපේ පුංචි universe එක special කරන දේවල් බලන්න. ✨</p><div class="constellation"><button data-star="You are my brightest star. ✨">✦</button><button data-star="You make every ordinary day shine. 💗">✧</button><button data-star="Wherever you are, that is my favourite place. 🌙">✦</button><button data-star="My favourite universe is the one where it is you and me. ♾️">✧</button><svg viewBox="0 0 320 180" aria-hidden="true"><path d="M35 125 L105 35 L190 90 L275 28 M105 35 L150 155 L275 28"/></svg></div><div id="starMessage" class="interactive-result">Choose a star, my Bubu. 💫</div></div></section>
 
-<section id="promises" class="reveal extra-section"><div class="wrap"><div class="tag">ජීවිත කාලයටම පුංචි පොරොන්දු</div><h2>ඔයාට දෙන මගේ පොරොන්දු 🤍</h2><p class="intro">මගේ හදවතින් ඔයාට දෙන පොරොන්දු ටිකක්. එකින් එක tap කරලා බලන්න. ❤️</p><div class="promise-list"><label><input type="checkbox"> හැමදාමත් මම තෝරගන්නේ ඔයාවමයි.</label><label><input type="checkbox"> ඔයාට ඇහුම්කන් දීලා ඔයාගේ හැඟීම්වලට ගරු කරනවා.</label><label><input type="checkbox"> ඔයාගේ ජයග්‍රහණවලදී සතුටු වෙලා අමාරු කාලවලදීත් ළඟින් ඉන්නවා.</label><label><input type="checkbox"> ඔයා එක්ක තවත් ලස්සන මතකයන් හදනවා.</label><label><input type="checkbox"> ඔයාව හිනස්සන්න හේතු හොයන එක කවදාවත් නවත්වන්නේ නැහැ.</label><label><input type="checkbox"> ඉවසීමෙන්, කරුණාවෙන් සහ අවංකව ඔයාට ආදරය කරනවා.</label></div></div></section>
-<section id="roseGarden" class="reveal extra-section"><div class="wrap"><div class="tag">ආදරයෙන් පිපෙන අපේ පුංචි garden එක</div><h2>අපේ පුංචි Rose Garden එක 🌹</h2><p class="intro">Button එක tap කරලා එකින් එක roses පිපෙන්න දෙමු. 🌹</p><div id="roseGardenBed" class="rose-garden"><span>🌱</span><span>🌱</span><span>🌱</span></div><button id="growRose" class="btn" type="button">Anju වෙනුවෙන් rose එකක් 🌹</button><p id="roseCount" class="interactive-result">ආදරයෙන් roses 0ක් පිපුණා.</p></div></section>
+
+
+
+
+
 <section id="grandFinale" class="reveal extra-section finale-section"><div class="wrap"><div class="tag">අවසාන පුංචි surprise එක</div><h2>අවසාන surprise එකට ready ද, Bubu? 🎆</h2><p class="intro">අද මේ පුංචි universe එකම celebrate කරන්නේ ඔයාවයි. Ready වුණාම පහළ button එක tap කරන්න. 💗</p><button id="finaleButton" class="btn" type="button">Anjuව celebrate කරමු! ✨</button></div></section>
-<div id="finaleOverlay" aria-hidden="true"><button id="closeFinale" type="button" aria-label="Close finale">×</button><div class="finale-content"><div class="finale-hearts">💗 ✨ 🌹 ✨ 💗</div><p>සුභ උපන්දිනයක්</p><h2>මගේ Anju</h2><h3>මගේ Bubu, මම ඔයාට හැමදාමත් ආදරෙයි. ❤️</h3><div class="finale-hearts">🎆 💖 🎇 💖 🎆</div><p class="forever-line">අදත්, හෙටත්, හැමදාටමත්… මම ඔයාගේමයි. ❤️</p></div></div>
+<div id="finaleOverlay" aria-hidden="true"><button id="closeFinale" type="button">×</button><div class="finale-content"><div class="finale-hearts">💗 ✨ 🌹 ✨ 💗</div><p>සුභ උපන්දිනයක්</p><h2>මගේ Anju</h2><h3>මගේ Bubu, මම ඔයාට හැමදාමත් ආදරෙයි. ❤️</h3><div class="finale-hearts">🎆 💖 🎇 💖 🎆</div><p class="forever-line">අදත්, හෙටත්, හැමදාටමත්… මම ඔයාගේමයි. ❤️</p></div></div>
 
 <section style="background:#fbf0f4" id="letter" class="reveal"><div class="wrap"><div class="tag">අවසානයට තව දෙයක්…</div><h2>මගේ Bubu වෙනුවෙන් 💗</h2>
 <div class="letter">My beautiful Anju,<br>ජීවිතේ හැම දවසක්ම perfect නොවුණත්, ඔයා මගේ ළඟ ඉන්න එක ඒ හැම දවසක්ම special කරනවා.
@@ -314,7 +304,6 @@ You are my favourite person, my happiness, and my forever love.
 <br>Thank you for being my person. Keep smiling, keep shining, and never forget how much you are loved.
 <div class="signature">Forever yours, ❤️</div></div></div></section>
 <footer>Made with endless love, just for Anju · <a href="#top" style="color:inherit">ඉහළට යමු ↑</a></footer>
-<div id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer"><button id="close" aria-label="Close">×</button><img id="largePhoto" alt="Our memory"><div class="lightbox-tools"><button type="button" id="previousPhoto">← පෙර photo එක</button><span id="photoCount">1 / 21</span><button type="button" id="nextPhoto">ඊළඟ photo එක →</button></div></div>
 <script>
 
 const intro=document.getElementById('envelopeIntro'),envelope=document.getElementById('loveEnvelope');
@@ -328,19 +317,6 @@ envelope.addEventListener('click',openLoveLetter);
 envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLoveLetter()}});
 document.body.style.overflow='hidden';
 
-const box=document.getElementById('lightbox'),large=document.getElementById('largePhoto');
-const photoButtons=[...document.querySelectorAll('.photo')];let currentPhoto=0,slideTimer=null;
-function showPhoto(index){currentPhoto=(index+photoButtons.length)%photoButtons.length;large.style.opacity='.25';large.src=photoButtons[currentPhoto].dataset.src;document.getElementById('photoCount').textContent=(currentPhoto+1)+' / '+photoButtons.length;large.onload=()=>{large.style.opacity='1'};}
-photoButtons.forEach((b,i)=>b.addEventListener('click',()=>{showPhoto(i);box.style.display='flex';document.body.style.overflow='hidden'}));
-function closePhoto(){box.style.display='none';large.src='';document.body.style.overflow='';stopSlideshow()}
-function stopSlideshow(){if(slideTimer){clearInterval(slideTimer);slideTimer=null}document.getElementById('startSlideshow').textContent='▶ අපේ memories බලමු'}
-function nextPhoto(){showPhoto(currentPhoto+1)}
-document.getElementById('close').addEventListener('click',closePhoto);
-document.getElementById('previousPhoto').addEventListener('click',()=>showPhoto(currentPhoto-1));
-document.getElementById('nextPhoto').addEventListener('click',nextPhoto);
-box.addEventListener('click',e=>{if(e.target===box)closePhoto()});
-document.addEventListener('keydown',e=>{if(box.style.display==='flex'){if(e.key==='Escape')closePhoto();if(e.key==='ArrowRight')nextPhoto();if(e.key==='ArrowLeft')showPhoto(currentPhoto-1)}});
-document.getElementById('startSlideshow').addEventListener('click',()=>{if(slideTimer){stopSlideshow();return}showPhoto(0);box.style.display='flex';document.body.style.overflow='hidden';slideTimer=setInterval(nextPhoto,3200);document.getElementById('startSlideshow').textContent='Ⅱ Pause slideshow'});
 const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
 const petalSymbols=['✧','❀','✦','♡'];
@@ -356,7 +332,7 @@ function updateScrollUI(){const max=document.documentElement.scrollHeight-innerH
 window.addEventListener('scroll',updateScrollUI,{passive:true});updateScrollUI();
 
 
-// Birthday magic: candle wishes, surprise gifts, and a random shared memory.
+// Birthday magic: candle wishes and surprise gifts.
 const candles=[...document.querySelectorAll('.candle')];
 const candleHint=document.getElementById('candleHint');
 const wishReveal=document.getElementById('wishReveal');
@@ -368,13 +344,8 @@ candles.forEach((candle,index)=>candle.addEventListener('click',()=>{
   if(!remaining){wishReveal.classList.add('show');for(let i=0;i<18;i++){const spark=document.createElement('span');spark.className='heart-pop';spark.textContent=['✨','💗','♡'][i%3];spark.style.left=(20+Math.random()*60)+'vw';spark.style.bottom=(25+Math.random()*15)+'px';spark.style.animationDelay=(Math.random()*.4)+'s';document.body.appendChild(spark);setTimeout(()=>spark.remove(),1900)}}
 }));
 document.querySelectorAll('.gift').forEach(gift=>gift.addEventListener('click',()=>{const result=document.getElementById('giftResult');result.textContent=gift.dataset.gift;result.classList.add('show');document.querySelectorAll('.gift').forEach(g=>g.style.outline='none');gift.style.outline='2px solid #c49a69'}));
-document.getElementById('randomMemory').addEventListener('click',()=>{const pick=Math.floor(Math.random()*photoButtons.length);showPhoto(pick);box.style.display='flex';document.body.style.overflow='hidden';});
 
 
-// Extra experiences selected by Navod for Anju.
-document.getElementById('scratchCard').addEventListener('click',e=>e.currentTarget.classList.add('revealed'));
-document.querySelectorAll('.constellation button').forEach(b=>b.addEventListener('click',()=>document.getElementById('starMessage').textContent=b.dataset.star));
-let roseCount=0;document.getElementById('growRose').addEventListener('click',()=>{if(roseCount<21){const r=document.createElement('span');r.textContent=['🌹','🌷','💐'][roseCount%3];document.getElementById('roseGardenBed').appendChild(r);roseCount++;document.getElementById('roseCount').textContent=roseCount+' '+(roseCount===1?'rose':'roses')+' planted with love for Anju. ❤️'}else{document.getElementById('roseCount').textContent='21 roses for 21 reasons — and a million more reasons to love you, Bubu! 💗'}});
 const finale=document.getElementById('finaleOverlay');document.getElementById('finaleButton').addEventListener('click',()=>{finale.classList.add('show');finale.setAttribute('aria-hidden','false');for(let i=0;i<34;i++){const f=document.createElement('span');f.className='finale-particle';f.textContent=['💗','✨','🌹','🎆'][i%4];f.style.cssText=`position:absolute;left:${Math.random()*100}%;top:${Math.random()*100}%;font-size:${14+Math.random()*22}px;animation:heartGlow ${1+Math.random()*2}s ease-in-out infinite alternate`;finale.appendChild(f)}});function closeFinale(){finale.classList.remove('show');finale.setAttribute('aria-hidden','true');finale.querySelectorAll('.finale-particle').forEach(x=>x.remove())}document.getElementById('closeFinale').addEventListener('click',closeFinale);finale.addEventListener('click',e=>{if(e.target===finale)closeFinale()});
 
 </script></body></html>
